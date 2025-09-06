@@ -1,0 +1,124 @@
+.container {
+  background-color: white;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%;
+  border: solid 2px black;
+  padding: 5px;
+  border-radius: 25px;
+  box-shadow: 0 0 15px black;
+  text-align: center;
+}
+
+
+.btncontainer {
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%;
+  padding: 5px;
+   box-shadow: 0 0 10px black;
+	 background-color: white;
+	 border-radius: 25px;
+ 
+}
+
+input[type=radio] {
+border: 0px;
+width: 3%;
+height: 2em;
+}
+
+button:hover {
+  opacity: 0.8;
+
+}
+
+.mainbtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: black;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  cursor: pointer;
+  width: 350px;
+}
+
+.buttons {
+  margin-top: 300px;
+  margin-left: 720px;
+ width: 270px;
+display: inline;
+
+}
+
+.btn {
+width: 180px;
+margin-top: 40px;
+margin-right: 25px;
+background-color: black;
+color: white;
+font-size: 25px;
+
+}
+
+
+.logoutbtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ff6666;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  width: 150px;
+}
+
+
+
+
+.feelingradiobuttonbox {
+
+  margin-top: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 22%;
+  padding: 15px;
+  padding-left: 25px;
+  border-radius: 25px;
+   box-shadow: 0 0 10px black;
+	 background-color: white;
+}
+
+.othertxt {
+	font-size:20px;
+}
+
+.feelingtext {
+font-size:30px;
+}
+
+label {
+margin-right:50px;
+font-size:40px;
+}
+
+.submitbtn {
+ justify-content: center;
+  display: flex;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: black;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  width: 150px;
+}

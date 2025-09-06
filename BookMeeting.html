@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html style="background-color:#808080;">
+<head>
+<link rel="stylesheet" type="text/css" href="css\meetingstyles.css" />
+ 
+<script type="text/javascript">
+        function show_alert() {
+            alert("Your meeting has been booked");
+        }
+</script>
+</head>
+<body>
+<div class="container">
+<h1>Book Meeting</h1>
+</div>
+<div>
+
+<div class="bookmeeting-container">
+	<h2>Your Personal supervisor is Bill Strong</h1>
+	<h3>Please select a day and time you wish to book a meeting for:</h3>
+	<form>
+	<br>
+	  <label for="day">Choose a Day:</label>
+	  <select name="day" id="day">
+		<option value="monday">Monday</option>
+		<option value="tuesday">Tuesday</option>
+		<option value="wednesday">Wednesday</option>
+		<option value="thursday">Thursday</option>
+		<option value="friday">Friday</option>
+	  </select>
+	  <br><br>
+	  <label for="time">Choose a Time:</label>
+	  <select name="time" id="time">
+		<option value="9">9am</option>
+		<option value="10">10am</option>
+		<option value="11">11am</option>
+		<option value="12">Midday</option>
+		<option value="13">1pm</option>
+		<option value="14">2pm</option>
+		<option value="15">3pm</option>
+		<option value="16">4pm</option>
+		<option value="17">5pm</option>
+	  </select>
+	  <br><br>
+	  <input class="bookbtn" type="submit" value="Book Meeting" onclick="show_alert()">
+	  <br><br>
+	</form>
+	
+</div>
+
+<button onclick="window.location.href = 'StudentPage.html';" class="backbtn" type="button">Back</button>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html style="background-color:#808080;">
+<head>
+<link rel="stylesheet" type="text/css" href="css\studentstyles.css" />
+<meta charset="UTF-8">
+ 
+ <script type="text/javascript">
+        function show_alert() {
+            alert("Your feelings has been submitted for review");
+        }
+</script>
+</head>
+<body>
+<div class="container">
+<h1 class="welcometxt">
+Report Feelings
+</h1>
+</div>
+
+
+<div class="feelingradiobuttonbox">
+<h3 class="feelingtext">Please select how you have felt over the last term:</h3>
+	<form>
+	  <br>
+	  <input type="radio" id="happy" name="fav_language" value="happy">
+	  <label for="happy">&#128578</label>
+	  <input type="radio" id="sad" name="fav_language" value="sad">
+	  <label for="sad">&#128577</label>
+	  <input type="radio" id="confused" name="fav_language" value="confused">
+	  <label for="confused">&#128565</label><br> <br>
+	  <input type="radio" id="angry" name="fav_language" value="angry">
+	  <label for="angry">&#128545</label>
+	  <input type="radio" id="unsure" name="fav_language" value="unsure">
+	  <label for="unsure">&#128543</label>
+	  <input type="radio" id="upset" name="fav_language" value="upset">
+	  <label for="upset">&#128557</label><br><br>
+	  <input type="radio" id="other" name="fav_language" value="other">
+	  <label class="othertxt" for="other">Other (Please Explain)</label>
+	  <br><br><br><br>
+      <textarea id="feelinginputbox" name="feelinginputbox" rows="10" cols="50">Please enter how you have felt this term has gone and what could be improved and worked upon to improve your experience</textarea>
+	 
+	</form>
+</div>
+      
+	  <div class="buttons">
+		  <button class="btn" onclick="show_alert()" class="logoutbtn" type="button">Submit</button>
+		  <button class="btn" onclick="window.location.href = 'StudentPage.html';" class="logoutbtn" type="button">Back</button>
+	  </div>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

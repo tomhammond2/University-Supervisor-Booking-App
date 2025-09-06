@@ -1,0 +1,140 @@
+.container {
+	 background-color: white;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%;
+  border: solid 2px black;
+  padding: 5px;
+  border-radius: 25px;
+  box-shadow: 0 0 15px black;
+  text-align: center;
+}
+
+.btncontainer {
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%;
+  padding: 5px;
+   box-shadow: 0 0 10px black;
+	 background-color: white;
+	 border-radius: 25px;
+ 
+}
+
+
+.mainbtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: black;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  cursor: pointer;
+  width: 350px;
+}
+
+.buttons {
+  margin-top: 300px;
+  margin-left: 720px;
+ width: 270px;
+display: inline;
+
+}
+
+.btn {
+width: 180px;
+margin-top: 40px;
+margin-right: 25px;
+background-color: black;
+color: white;
+font-size: 25px;
+
+}
+
+.backbtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ff6666;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  width: 150px;
+}
+
+.bookmeeting-container{
+  margin-top: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%;
+  padding: 5px;
+  text-align: center;
+    box-shadow: 0 0 10px black;
+	 background-color: white;
+	 border-radius: 25px;
+}
+
+
+table {
+  border-collapse: collapse;
+  width: 90%;  
+    margin-top: 20px;  
+	margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+
+table, td, th {
+  border: 3px solid black;
+  padding: 10px;
+}
+
+.titletxt {
+font-size:30px;	
+}
+
+.bookbtn {
+	background-color: black;
+	color: white;
+	padding: 5px;
+	padding-left: 20px;
+	padding-right: 20px;
+	font-size: 20px;
+	  border-radius: 10px;
+}
+
+
+
+.viewbtn {
+  justify-content: center;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ff6666;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  width: 150px;
+}
+
+.logoutbtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ff6666;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+  width: 150px;
+}
+
